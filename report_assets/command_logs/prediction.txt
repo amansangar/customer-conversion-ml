@@ -1,0 +1,4 @@
+$ python -m src.predict --input data/prediction_template.csv --output outputs/template_predictions.csv --model-path outputs/best_model.joblib
+
+INFO | Scored 1 rows.
+INFO | Predictions saved to: outputs\template_predictions.csv

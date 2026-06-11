@@ -1,0 +1,9 @@
+Group No: X
+
+Group Members: Aman Sangar, [Name 2], [Name 3]
+
+Topic: Learning from Observation
+
+Problem: Predicting Customer Conversion in Marketing Campaigns
+
+Short Description: This project will use supervised machine learning models to predict whether a customer will respond positively to a marketing campaign. Algorithms such as KNN, Logistic Regression, Decision Trees and Random Forest will be compared and evaluated using classification metrics. The project will also discuss ethical issues such as data privacy, customer profiling and responsible use of marketing data.

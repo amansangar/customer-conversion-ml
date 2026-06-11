@@ -1,0 +1,4 @@
+$ python -m black --check .
+
+All done! \u2728 \U0001f370 \u2728
+28 files would be left unchanged.
